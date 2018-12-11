@@ -1,7 +1,7 @@
 ## Downloading the files
 In some cases where internet might be unavailable, for example examns or similar, an offline version might be prefered.
 
-To download the webapp, goto [mega.nz](https://mega.nz/#F!nPBl0QqJ!ef6YR3pnGECC3kpX1czgDg)
+To download the webapp, go [here](https://mega.nz/#F!nPBl0QqJ!ef6YR3pnGECC3kpX1czgDg)
 and download the latest version.
 
 ### Choosing correct filetype
